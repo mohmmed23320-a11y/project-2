@@ -1,0 +1,80 @@
+:root{
+    --Green: hsl(75, 94%, 57%);
+    --Grey700:hsl(0, 0%, 20%);
+--Grey800:hsl(0, 0%, 12%);
+--Grey900:hsl(0, 0%, 8%);
+--White:hsl(0, 0%, 100%);
+
+}
+@font-face {
+    font-family: 'cairo';
+    src: url(assets/fonts/Inter-VariableFont_slnt\,wght.ttf );
+}
+@font-face {
+    font-family:'cairo' ;
+    src: url(assets/fonts/static/Inter-Bold.ttf);
+}
+@font-face {
+    font-family: 'cairo';
+    src: url(assets/fonts/static/Inter-Regular.ttf);
+}
+@font-face {
+    font-family: 'cairo';
+    src: url(assets/fonts/static/Inter-SemiBold.ttf);
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'cairo';
+
+}
+body{
+    width: 100%;
+    min-height: 100vh;
+   background-color: var(--Grey900);
+   display: flex;
+    justify-content: center;
+     align-items: center;
+    
+}
+.card{
+    width: 29%;
+    padding: 25px;
+    background-color: var(--Grey800);
+    border-radius: 20px;
+    text-align: center;
+
+}
+ .logo img{
+    width: 80px;
+    border-radius: 40%;
+    margin-bottom: 20px;
+}
+.text h1{
+    color: var(--White);
+    margin: 10px 0;
+    text-transform: uppercase;
+}
+body .card .text :nth-child(2){
+    color: var(--Green);
+}
+body .card .text :nth-child(3){
+    margin:25px 0 ;
+    color: rgba(0, 98, 255, 0.827);;
+    font-size: larger;
+}
+body .card .socail a{
+    display: block;
+    text-decoration: none;
+    color: var(--White);
+    margin: 25px 0;
+    background-color: var(--Grey700);
+    padding: 15px;
+    border-radius: 10px;
+    /* transition: 0.5s; */
+}
+body .card .socail a:hover{
+    background-color: var(--Green);
+    color:var(--Grey900);
+}
